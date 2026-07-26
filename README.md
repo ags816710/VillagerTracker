@@ -1,9 +1,11 @@
-# Villager Tracker
+# VillagerTracker
 
-## Setup
+Gone are the days of a multitude of signs and waypoints for remembering which of your villagers sells which items.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+## Features
+
+## Usage
 
 ## License
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+This project is licenced under the MIT Licence. See [LICENSE](LICENSE) for more information. 
